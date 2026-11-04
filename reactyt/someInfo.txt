@@ -1,0 +1,4 @@
+hooks --> Special type of functions 
+middleware --> kisi rout ko chalane se aphle kucch hame users ko show karana ho to middleware ka use hota hai
+
+Atlas password --// kZHfEFJ85GGra8RH
