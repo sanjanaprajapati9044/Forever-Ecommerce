@@ -82,6 +82,28 @@ npm run dev
 
 See `backend/.env.example`. You need a MongoDB connection string, a JWT secret, admin credentials, Cloudinary keys, and a Stripe secret key.
 
+## Environment Variables
+
+**Backend** (`backend/.env`)
+```
+PORT=4000
+MONGODB_URI=
+JWT_SECRET=
+ADMIN_EMAIL=
+ADMIN_PASSWORD=
+CLOUDINARY_NAME=
+CLOUDINARY_API_KEY=
+CLOUDINARY_SECRET_KEY=
+STRIPE_SECRET_KEY=
+```
+
+**Frontend and Admin** (`frontend/.env` and `admin/.env`)
+```
+VITE_BACKEND_URL=http://localhost:4000
+```
+
+Fill in your own values. Never commit real keys to GitHub.
+
 ## Stripe Testing
 
 Use the test card `4242 4242 4242 4242` with any future expiry date and any CVC.
