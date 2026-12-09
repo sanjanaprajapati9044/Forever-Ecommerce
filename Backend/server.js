@@ -31,3 +31,5 @@ app.get('/', (req,res)=>{
 })
 
 app.listen(port, ()=> console.log('server started on PORT:' + port))
+
+module.exports = app
