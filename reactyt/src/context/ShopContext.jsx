@@ -4,8 +4,6 @@ import { toast } from "react-toastify";
 import { useNavigate } from "react-router-dom";
 export const ShopContext = createContext();
 
-
-
 const ShopContextProvider = (props)=>{
     const currency ='$';
     const delivery_fee = 10;
