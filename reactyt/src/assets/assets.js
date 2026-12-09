@@ -66,7 +66,6 @@ export const assets = {
     star_dull_icon,
     bin_icon,
     razorpay_logo,
-    stripe_logo,
     emptyCart
     // quality_icon,   
     // exchange_icon,
